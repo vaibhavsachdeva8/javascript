@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+      .he {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <button>Click</button>
+    <!-- <p style="border: 1px solid red; padding: 10px">Example for jquery</p> -->
+    <input type="text" value="Admin" />
+  </body>
+
+  <script>
+    // val
+    $(document).ready(function () {
+      $("button").click(function () {
+        alert($("input").val());
+      });
+    });
+    //text
+    // $(document).ready(function () {
+    //   $("button").click(function () {
+    //     $("p").text("hello");
+    //   });
+    // });
+    //html
+    // $(document).ready(function () {
+    //   $("button").click(function () {
+    //     $("p").html("<h1>hello</h1>");
+    //   });
+    // });
+    //attr
+    // $(document).ready(function () {
+    //   $("button").click(function () {
+    //     $("p").attr("class", "he");
+    //   });
+    // });
+  </script>
+</html>
